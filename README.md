@@ -3,7 +3,6 @@
 - 🌱 I’m currently learning full stack web development 
 - 💞️ I’m looking to collaborate on web applications 
 - 📫 How to reach me ...[Email: umar26660@gmail.com]
-- 😄 Pronouns: Dear 😅
 - ⚡ Fun fact: Code is the growth 
 
 <!---
