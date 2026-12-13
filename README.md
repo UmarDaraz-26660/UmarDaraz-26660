@@ -101,6 +101,6 @@ Dashboards for admins, teachers, students and parents: attendance, scheduling, r
 ## Contact
 
 - Portfolio: [umardaraz.vercel.app](https://umardaraz.vercel.app)
-- LinkedIn: [linkedin.com/in/umardaraz](https://linkedin.com/in/umardaraz)
+- LinkedIn: [linkedin.com/in/umardaraz](https://www.linkedin.com/in/umar-daraz-97a343384)
 - Email: umar26660@gmail.com
 - WhatsApp: +92 318 4929544
