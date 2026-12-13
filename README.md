@@ -94,7 +94,6 @@ Dashboards for admins, teachers, students and parents: attendance, scheduling, r
 
 ## GitHub Stats
 
-![Umar's GitHub stats](https://github-readme-stats.vercel.app/api?username=UmarDaraz-26660&show_icons=true&theme=tokyonight&hide_border=true)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UmarDaraz-26660&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
