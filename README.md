@@ -1,6 +1,6 @@
 # Hi, I'm Umar Daraz
 
-### Full Stack Developer | React · Node.js · TypeScript
+### Full Stack Developer | React · Node.js · TypeScript · JavaScript
 
 I'm a full-stack developer from Sargodha, Pakistan, building and shipping production web applications — from database schema to deployed URL. My work includes enterprise ERP and double-entry accounting systems used by real businesses, not just demo projects.
 
@@ -13,12 +13,12 @@ I'm a full-stack developer from Sargodha, Pakistan, building and shipping produc
 
 ## What I Do
 
-- **Frontend** — React, TypeScript, Tailwind CSS, TanStack Query, Framer Motion
-- **Backend** — Node.js, Express, REST APIs, JWT authentication, role-based access control, Prisma
-- **Databases** — MySQL, PostgreSQL, MongoDB, SQLite; schema design and ACID transactions
-- **Business systems** — ERP, double-entry accounting, installment engines, maker-checker approval workflows, audit trails
-- **AI & automation** — OpenAI API, N8N workflows, lead scraping and enrichment
-- **Deployment** — Vercel, Railway, Netlify, cPanel, Cloudflare R2
+- **Frontend**  React, TypeScript, Tailwind CSS, TanStack Query, Framer Motion
+- **Backend**   Node.js, Express, REST APIs, JWT authentication, role-based access control, Prisma
+- **Databases** MySQL, PostgreSQL, MongoDB, SQLite; schema design and ACID transactions
+- **Business systems**  ERP, double-entry accounting, installment engines, maker-checker approval workflows, audit trails
+- **AI & automation** OpenAI API, N8N workflows, lead scraping and enrichment
+- **Deployment** Vercel, Railway, Netlify, cPanel, Cloudflare R2
 
 ---
 
