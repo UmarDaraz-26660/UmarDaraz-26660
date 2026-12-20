@@ -90,13 +90,11 @@ Dashboards for admins, teachers, students and parents: attendance, scheduling, r
 `React · Node.js · Express · MySQL · Tailwind CSS`
 [Code](https://github.com/UmarDaraz-26660/Quran-Learn-Web-Application) · [Case study](https://umardaraz.vercel.app/projects/quran-learn)
 
----
 
 ## GitHub Stats
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=UmarDaraz-26660&layout=compact&theme=tokyonight&hide_border=true)
 
----
 
 ## Contact
 
