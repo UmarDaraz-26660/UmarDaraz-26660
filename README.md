@@ -1,6 +1,6 @@
 # Hi, I'm Umar Daraz
 
-### Full Stack Developer | React · Node.js · TypeScript · JavaScript
+### Full Stack Web Developer | React · Node.js · TypeScript · JavaScript
 
 I'm a full-stack developer from Sargodha, Pakistan, building and shipping production web applications — from database schema to deployed URL. My work includes enterprise ERP and double-entry accounting systems used by real businesses, not just demo projects.
 
